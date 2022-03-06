@@ -25,6 +25,7 @@
 | column | data type | details |
 | -------|-----------|-------- |
 |id | integer |not null, primary key|
+|  userId |integer | not null |
 |  title | string(50) | not null|
 | imageUrl |text | not null|
 | description |text | not null|
@@ -32,7 +33,8 @@
 | updatedAt | datetime | not null |
 
 
-<img width="736" alt="Screen Shot 2022-03-05 at 2 17 21 PM" src="https://user-images.githubusercontent.com/45487472/156899578-8b5c03c7-cc39-4f7b-942a-177aeddce8f7.png">
+<img width="1049" alt="Screen Shot 2022-03-05 at 6 35 18 PM" src="https://user-images.githubusercontent.com/45487472/156904312-e2a30bba-d932-4636-ad3f-f6623198a6f7.png">
+
 
 
 
