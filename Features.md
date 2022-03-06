@@ -5,7 +5,7 @@
 * Logged out users are directed to the home page.
 
 ## Feature 1 - Questions
-### User can:
+### Users can:
 * Create a post by adding questions.
 * Read all the questions they have posted.
 * Update their questions (if there are no answers).
