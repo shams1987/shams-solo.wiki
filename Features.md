@@ -8,13 +8,12 @@
 ### Users can:
 * Create a post by adding questions.
 * Read all the questions they have posted.
-* Update their questions (if there are no answers).
-* Delete their questions (including all answers).
+* Update their questions.
+* Delete their questions.
 
 ## Feature 2 - Answers
 ### Users can:
 * Create a post answering to another user's question.
 * Read their answers.
-* Update their answers.
 * Delete their answers.
 
